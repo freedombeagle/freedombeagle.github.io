@@ -34,21 +34,56 @@
         <div class="nav-more__menu" id="nav-more-home" hidden>
           <a href="{{ '/series.html' | relative_url }}">Series</a>
           <a href="{{ '/congress-explained.html' | relative_url }}">Congress Explained</a>
+          <a href="{{ '/about.html' | relative_url }}">About &amp; Standards</a>
           <a href="{{ '/search.html' | relative_url }}">Search</a>
         </div>
       </div>
     </nav>
   </header>
 
+  <p class="section-label">Start with the scorecards</p>
+
+  <div class="hub">
+    <a class="hub__card" href="{{ '/articles/vendor-audit-scorecard.html' | relative_url }}">
+      <span class="hub__grade">48</span>
+      <span class="hub__name">The Vendor Audit</span>
+      <span class="hub__desc">Seven license-plate-reader vendors, graded on their own documents.</span>
+    </a>
+    <a class="hub__card" href="{{ '/articles/capitol-audit-scorecard.html' | relative_url }}">
+      <span class="hub__grade">51</span>
+      <span class="hub__name">The Capitol Audit</span>
+      <span class="hub__desc">Congress measured against the powers Article I actually grants it.</span>
+    </a>
+    <a class="hub__card" href="{{ '/articles/risk-of-rights-scorecard.html' | relative_url }}">
+      <span class="hub__grade">56</span>
+      <span class="hub__name">Risk of Rights</span>
+      <span class="hub__desc">The Bill of Rights, amendment by amendment, as it applies to you.</span>
+    </a>
+    <a class="hub__card" href="{{ '/articles/grievance-audit-scorecard.html' | relative_url }}">
+      <span class="hub__grade">54</span>
+      <span class="hub__name">The Grievance Audit</span>
+      <span class="hub__desc">The 27 grievances of 1776, checked against the country today.</span>
+    </a>
+    <a class="hub__card" href="{{ '/articles/grid-grab-indiana-aes-monrovia.html' | relative_url }}">
+      <span class="hub__grade">5 states</span>
+      <span class="hub__name">The Grid Grab</span>
+      <span class="hub__desc">Eminent domain for data-center power lines, state by state.</span>
+    </a>
+  </div>
+
+  <p class="hub__follow">New here? <a href="https://freedombeagle.substack.com">Get the newsletter</a> and follow <a href="https://x.com/BeagleJones1776">@BeagleJones1776 on X</a> — every investigation lands there first.</p>
+
   <p class="section-label">Latest</p>
 
-  {% for post in site.posts %}
+  {% for post in site.posts limit: 15 %}
   <a class="teaser" href="{{ post.url | relative_url }}">
-    <p class="teaser__kicker">{{ post.section }}{% if post.grade %}<span class="teaser__grade {% if post.grade >= 65 %}teaser__grade--high{% elsif post.grade < 45 %}teaser__grade--low{% endif %}">{{ post.grade }}</span>{% endif %}</p>
+    <p class="teaser__kicker">{{ post.section }} &middot; <span class="teaser__date">{{ post.date | date: "%b %-d, %Y" }}</span>{% if post.grade %}<span class="teaser__grade {% if post.grade >= 65 %}teaser__grade--high{% elsif post.grade < 45 %}teaser__grade--low{% endif %}">{{ post.grade }}</span>{% endif %}</p>
     <h2 class="teaser__headline">{{ post.title }}</h2>
     <p class="teaser__dek">{{ post.dek }}</p>
   </a>
   {% endfor %}
+
+  <p class="hub__follow">That is the latest 15 of {{ site.posts.size }} articles. Browse the <a href="{{ '/series.html' | relative_url }}">completed series</a>, the <a href="{{ '/sections/on-the-scent.html' | relative_url }}">sections</a>, or <a href="{{ '/search.html' | relative_url }}">search the archive</a>.</p>
 
   {% include footer.html %}
 </div>
