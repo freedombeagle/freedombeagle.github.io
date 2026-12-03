@@ -20,6 +20,10 @@ defaults:
       type: posts
     values:
       layout: article
+  - scope:
+      path: "admin"
+    values:
+      sitemap: false
 
 exclude:
   - EDITING.md
