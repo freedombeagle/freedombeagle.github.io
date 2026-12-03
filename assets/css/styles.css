@@ -282,6 +282,81 @@ img { max-width: 100%; display: block; }
   max-width: 62ch;
   margin: 0;
 }
+.teaser__date { color: var(--ink-soft); }
+
+/* Homepage scorecard hub */
+.hub {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin: 0 0 18px;
+}
+.hub__card {
+  display: block; text-decoration: none; color: inherit;
+  border: 1px solid var(--rule);
+  padding: 16px;
+}
+.hub__card:hover { border-color: var(--stamp); }
+.hub__grade {
+  display: block;
+  font-family: 'Libre Caslon Display', Georgia, serif;
+  font-size: 30px; line-height: 1;
+  color: var(--stamp);
+  margin: 0 0 8px;
+}
+.hub__name {
+  display: block;
+  font-family: 'Courier Prime', monospace;
+  font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
+  margin: 0 0 6px;
+}
+.hub__desc {
+  display: block;
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 14px; line-height: 1.5;
+  color: var(--ink-soft);
+}
+.hub__follow {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 16px; line-height: 1.6;
+  color: var(--ink-soft);
+  margin: 0 0 8px;
+}
+.hub__follow a { color: var(--focus); }
+
+/* Article footer call to action */
+.article__cta {
+  border-top: 1px solid var(--rule);
+  margin-top: 48px;
+  padding-top: 24px;
+  max-width: 68ch;
+}
+.article__cta-label {
+  font-family: 'Courier Prime', monospace;
+  font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--stamp);
+  margin: 0 0 10px;
+}
+.article__cta-text {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 16px; line-height: 1.6;
+  color: var(--ink-soft);
+  margin: 0 0 14px;
+}
+.article__cta-text a { color: var(--focus); }
+.article__cta-links {
+  display: flex; flex-wrap: wrap; gap: 10px;
+  margin: 0 0 18px;
+}
+.article__cta-links a {
+  font-family: 'Courier Prime', monospace;
+  font-size: 12px; letter-spacing: .04em;
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--rule);
+  padding: 8px 12px;
+}
+.article__cta-links a:hover { color: var(--stamp); border-color: var(--stamp); }
 
 /* Article page */
 .article {

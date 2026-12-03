@@ -2,8 +2,13 @@ title: Freedom Beagle
 description: Independent journal on constitutional rights, the law as it actually applies to you, and the current events testing both.
 url: "https://freedombeagle.us"
 baseurl: ""
+lang: en
 
 permalink: /articles/:title:output_ext
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
 
 # Build posts even if their timestamp is ahead of the build server's clock.
 # Without this, same-day posts with later-hour timestamps get skipped as "future".
@@ -18,4 +23,5 @@ defaults:
 
 exclude:
   - EDITING.md
+  - EDITORIAL-STYLE.md
   - README.md

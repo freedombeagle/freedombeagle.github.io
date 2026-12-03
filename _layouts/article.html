@@ -31,6 +31,8 @@
 <meta property="og:image:width" content="1500">
 <meta property="og:image:height" content="600">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BeagleJones1776">
+<meta name="twitter:creator" content="@BeagleJones1776">
 <meta name="twitter:title" content="{{ page.title | strip_html }}">
 <meta name="twitter:description" content="{{ page.dek | strip_html | strip_newlines | truncate: 200 }}">
 <meta name="twitter:image" content="{{ share_url }}">
@@ -51,12 +53,20 @@
     <div class="article__body">
       {{ content }}
     </div>
+
+    <div class="article__cta">
+      <p class="article__cta-label">Keep following the scent</p>
+      <p class="article__cta-text">Freedom Beagle reports from documents, not press releases — no party, no masters, no leash. Get each new investigation in your inbox, and pass this one along if it earned it.</p>
+      <p class="article__cta-links">
+        <a href="https://freedombeagle.substack.com">Subscribe to the newsletter</a>
+        <a href="https://x.com/intent/post?text={{ page.title | url_encode }}&amp;url={{ page.url | absolute_url | url_encode }}">Share on X</a>
+        <a href="https://x.com/BeagleJones1776">Follow @BeagleJones1776</a>
+      </p>
+      <p class="article__cta-text">Have a document we should see, or a correction we should make? Write to <a href="mailto:freedom.beagle1776@gmail.com">freedom.beagle1776@gmail.com</a> — tips are kept confidential, and corrections are published in the open. See <a href="{{ '/about.html' | relative_url }}">About &amp; Standards</a>.</p>
+    </div>
   </article>
 
-  <footer class="site-footer">
-    <span>&copy; 2026 Freedom Beagle. No masters. No leash.</span>
-    <span><a href="{{ '/about.html' | relative_url }}">About &amp; Standards</a> &middot; <a href="{{ '/congress-explained.html' | relative_url }}">Congress Explained</a> &middot; <a href="{{ '/' | relative_url }}">Home</a></span>
-  </footer>
+  {% include footer.html %}
 </div>
 
 <script src="{{ '/assets/js/nav.js' | relative_url }}"></script>
