@@ -3,7 +3,6 @@ title: In July, 2,899 Cameras Watched Tennessee's Roads. The Map Now Says 3,758.
 date: 2026-12-04
 section: Field Notes
 dek: Five months after our first count, volunteers have mapped 859 more license plate readers in Tennessee — while 388 local decisions nationwide have gone against the cameras. What changed, what the numbers prove, and what they don't.
-cover: article-cover-tennessee-cameras-five-months-on.png
 ---
 
 In July, [we opened a piece about Tennessee's license plate readers](https://freedombeagle.us/articles/tennessee-cameras-deflock.html) with a question: when did you vote for this? Five months on, the map has gotten bigger. So has the argument about it. This update follows the same rules: open-record counts, every figure dated.
