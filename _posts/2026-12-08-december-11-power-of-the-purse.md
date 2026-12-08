@@ -20,7 +20,7 @@ If no new law is enacted by Friday night, a funding gap begins Saturday, Decembe
 
 ## The twelve bills, by the numbers
 
-As of December 2, 2026 (Congress.gov):
+As of December 7, 2026 (Congress.gov):
 
 - **Enacted into law: 0 of 12.**
 - **Passed the House: 3** — Military Construction and Veterans Affairs (H.R. 8469, May 15, 400–15), Agriculture and FDA (H.R. 8646, June 4, 213–210), National Security and State (H.R. 8595, July 15, 217–209).
@@ -37,7 +37,7 @@ On December 2, Senators Tammy Duckworth, Tim Kaine, and Jeff Merkley unveiled am
 
 The responses describe a negotiation, not a settlement. Armed Services Chair Roger Wicker said the language "needs more work"; Appropriator John Kennedy called blocking offensive-operations money "probably workable" but warned, per Politico: "If they want to try to cut off funding for the blockade, then we're going to have a shutdown." House appropriator Rosa DeLauro has not drawn the same red line, arguing — The Hill reported December 1 — that her party holds more leverage in the full-year 2027 debate.
 
-The shape under discussion, per Punchbowl News, is a CR to late March or early April 2027; as of December 2, no vote date had been announced. Behind every position sits the November result: Democrats take both chambers on January 3, 2027.
+The shape under discussion, per Punchbowl News, is a CR to late March or early April 2027. A first vote was scheduled and then postponed: the Senate was set to vote at 5:30 p.m. Eastern on Monday, December 7, on cloture on the motion to proceed to H.R. 2913, the bill leaders designated as the vehicle for the next CR. At 4:30 p.m., Senator Jon Husted obtained unanimous consent that the cloture motion ripen at a time to be determined by the majority leader in consultation with the minority leader, according to the Senate Daily Press Gallery's floor log. As of Monday night, no deal text had been published and no new vote time had been announced. Behind every position sits the November result: Democrats take both chambers on January 3, 2027.
 
 ## What the rubric measured
 
@@ -73,7 +73,8 @@ The Constitution gives Congress two relevant powers: no money leaves the Treasur
 - 31 U.S.C. § 1341; 31 U.S.C. § 1342; 50 U.S.C. § 1544(b) (War Powers Resolution, P.L. 93-148) — [U.S. Code](https://uscode.house.gov/us/usc/119-121/t50/s1544/)
 - U.S. Const. art. I, § 8, cl. 11; art. I, § 9, cl. 7
 - *Clinton v. City of New York*, 524 U.S. 417 (1998)
-- FY2027 bill statuses read from Congress.gov, Dec. 2, 2026 — [bill-by-bill table](https://gov.house/government-shutdown/); [appropriations tracker](https://governmentshutdowntracker.com/appropriations-tracker/)
+- FY2027 bill statuses read from Congress.gov, Dec. 7, 2026 — [bill-by-bill table](https://gov.house/government-shutdown/); [appropriations tracker](https://governmentshutdowntracker.com/appropriations-tracker/)
+- U.S. Senate Daily Press Gallery, floor log for Monday, December 7, 2026 (H.R. 2913 cloture motion postponed by unanimous consent; no new time set) — [floor log](https://www.dailypress.senate.gov/monday-december-7-2026/)
 - Breaking Defense, "Senate Democrats propose adding Iran War funding restrictions to CR," Dec. 2, 2026 — [article](https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/)
 - Politico, Dec. 2, 2026, and The Hill, Dec. 1, 2026, via [Kalshi News summary](https://news.kalshi.com/p/government-shutdown-odds-december-11-2026); Punchbowl News on CR duration, via Dec. 1–2 reporting
 - NorthJersey.com, "Government shutdown 2026 latest updates," Dec. 2, 2026 (no vote date announced) — [article](https://www.northjersey.com/story/news/2026/12/02/government-shutdown-update-2026-continuing-resolution-2027-when-will-congress-vote-status-chances-of/93051766007/)
