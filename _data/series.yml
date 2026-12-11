@@ -30,3 +30,7 @@ series:
     slug: vendor-audit
     status: complete
     description: "The private companies selling public-safety surveillance, graded on one question: does what they tell the public match what they write in their own product pages and legal policies."
+  - name: "The Three Branches Audit"
+    slug: three-branches-audit
+    status: active
+    description: "One question run through all three branches — Congress, the executive, and the courts — each graded against its own constitutional job on the documented record."
