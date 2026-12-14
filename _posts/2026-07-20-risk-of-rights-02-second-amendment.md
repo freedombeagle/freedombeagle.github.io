@@ -63,6 +63,6 @@ The 1791 text was one contested sentence. The 2026 record is a robust, individua
 - [*District of Columbia v. Heller*, 554 U.S. 570 (2008)](https://supreme.justia.com/cases/federal/us/554/570/) — individual right recognized
 - [*McDonald v. City of Chicago*, 561 U.S. 742 (2010)](https://supreme.justia.com/cases/federal/us/561/742/) — right applied to the states
 - [*N.Y. State Rifle & Pistol Ass'n v. Bruen*, 597 U.S. 1 (2022)](https://www.supremecourt.gov/opinions/21pdf/20-843_7j80.pdf) — public carry; history-and-tradition test
-- [*United States v. Rahimi*, 602 U.S. 680 (2024)](https://www.supremecourt.gov/opinions/23pdf/22-915_8n5a.pdf) — domestic-violence disarmament upheld 8–1
+- [*United States v. Rahimi*, 602 U.S. 680 (2024)](https://www.supremecourt.gov/opinions/23pdf/22-915_8o6b.pdf) — domestic-violence disarmament upheld 8–1
 - [Congressional Research Service — The Second Amendment at the Supreme Court (LSB11108)](https://www.congress.gov/crs-product/LSB11108) — post-Bruen challenges to federal gun laws
 - Black's Law Dictionary (12th ed. 2024) — definitions: bear arms; incorporation; means-end review

@@ -55,7 +55,7 @@ Why does nearly everyone plead? The National Association of Criminal Defense Law
 
 ## The counterweight
 
-Honesty requires the other side of the ledger. Plea bargaining is voluntary in form, and the Supreme Court upheld its constitutionality in *Brady v. United States*, 397 U.S. 742 (1970); many defendants genuinely benefit from certainty and reduced charges, and no court has held the system unconstitutional as a whole. Defenders argue the courts would collapse under the volume of full trials — roughly 70,000+ federal criminal cases a year against a judiciary built for a fraction of that at trial. That defense is worth stating precisely, because it concedes the audit's central fact: the system as built cannot afford the right as written.
+Honesty requires the other side of the ledger. Plea bargaining is voluntary in form, and the Supreme Court upheld its constitutionality in *Brady v. United States*, 397 U.S. 742 (1970); many defendants genuinely benefit from certainty and reduced charges, and no court has held the system unconstitutional as a whole. Defenders argue the courts would collapse under the volume of full trials — about 67,000 sentenced cases a year against a judiciary built for a fraction of that at trial. That defense is worth stating precisely, because it concedes the audit's central fact: the system as built cannot afford the right as written.
 
 ## The audit
 
@@ -74,12 +74,12 @@ The 1776 grievance was that a distant government decided guilt without juries. T
 - [*Missouri v. Frye*, 566 U.S. 134 (2012)](https://supreme.justia.com/cases/federal/us/566/134/) — 97% federal / 94% state convictions by plea
 - [*Lafler v. Cooper*, 566 U.S. 156 (2012)](https://supreme.justia.com/cases/federal/us/566/156/) — "a system of pleas, not a system of trials"
 - [*Brady v. United States*, 397 U.S. 742 (1970)](https://supreme.justia.com/cases/federal/us/397/742/) — plea bargaining upheld
-- [*Leonard v. Texas*, 580 U.S. 1178 (2017)](https://www.supremecourt.gov/opinions/16pdf/16-122_1qm1.pdf) — Thomas, J., statement on forfeiture
+- [*Leonard v. Texas*, 580 U.S. 1178 (2017)](https://www.supremecourt.gov/opinions/16pdf/16-122_1b7d.pdf) — Thomas, J., statement on forfeiture
 - [*Timbs v. Indiana*, 586 U.S. 146 (2019)](https://supreme.justia.com/cases/federal/us/586/17-1091/) — Excessive Fines Clause applies to states
 - [*SEC v. Jarkesy*, 603 U.S. 109 (2024)](https://www.supremecourt.gov/opinions/23pdf/22-859_1924.pdf) — Seventh Amendment jury right vs. agency tribunals
 - [Pew Research Center — Only 2% of federal criminal defendants go to trial (2019)](https://www.pewresearch.org/short-reads/2019/06/11/only-2-of-federal-criminal-defendants-go-to-trial-and-most-who-do-are-found-guilty/) — trial rate and historical decline
 - [*United States v. $124,700 in U.S. Currency*, 458 F.3d 822 (8th Cir. 2006)](https://law.justia.com/cases/federal/appellate-courts/F3/458/822/546211/) — in rem forfeiture example
 - [NACDL — The Trial Penalty (2018)](https://www.nacdl.org/Document/TrialPenaltySixthAmendmentRighttoTrialNearExtinct) — plea/trial sentencing gap
 - [Institute for Justice — Policing for Profit (3d ed. 2020)](https://ij.org/report/policing-for-profit-3/) — $68.8 billion forfeited 2000–2019
-- [U.S. Sentencing Commission — Annual Sourcebook](https://www.ussc.gov/research/sourcebook) — federal trial rates
+- [U.S. Sentencing Commission — Annual Sourcebook](https://www.ussc.gov/sites/default/files/pdf/research-and-publications/annual-reports-and-sourcebooks/2025/Table11.pdf) — federal trial rates
 - Black's Law Dictionary (12th ed. 2024) — definitions: trial by jury; plea bargain; in rem
