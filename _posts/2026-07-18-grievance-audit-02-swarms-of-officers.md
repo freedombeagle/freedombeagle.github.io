@@ -84,7 +84,7 @@ The 1776 grievance was a government that grew offices beyond counting and loosed
 - [National Archives — Code of Federal Regulations](https://www.archives.gov/federal-register/cfr/about.html) — 50 titles, ~200 volumes
 - [Pew Research Center — What the data says about federal workers (2025)](https://www.pewresearch.org/short-reads/2025/01/07/what-the-data-says-about-federal-workers/) — federal workforce size
 - [USAFacts — How many people work for the federal government?](https://usafacts.org/articles/how-many-people-work-for-the-federal-government/) — ~2.9M / ~2.14M ex-postal
-- [Mercatus Center — RegData / QuantGov](https://www.quantgov.org/regdata) — over one million CFR regulatory restrictions
+- [Mercatus Center — RegData / QuantGov](https://www.quantgov.org/federal-regulatory-growth) — over one million CFR regulatory restrictions
 - [*Chevron U.S.A., Inc. v. NRDC*, 467 U.S. 837 (1984)](https://supreme.justia.com/cases/federal/us/467/837/) — deference doctrine (overruled)
 - [*Loper Bright Enterprises v. Raimondo*, 603 U.S. 369 (2024)](https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf) — Chevron overruled; APA requires independent judgment
 - [*West Virginia v. EPA*, 597 U.S. 697 (2022)](https://www.supremecourt.gov/opinions/21pdf/20-1530_n758.pdf) — major questions doctrine
