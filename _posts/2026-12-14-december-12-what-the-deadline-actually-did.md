@@ -131,5 +131,5 @@ The Constitution gives Congress the purse and the war power. In July we measured
 - Continuing appropriations for fiscal year 1974, Pub. L. No. 93-52, § 108, 87 Stat. 130, 134 (July 1, 1973) — [Statutes at Large](https://www.govinfo.gov/content/pkg/STATUTE-87/pdf/STATUTE-87-Pg130.pdf)
 - CNN, "President Trump signs bill to reopen government, ending longest shutdown in US history," Nov. 12, 2025 — [article](https://www.cnn.com/2025/11/12/politics/government-shutdown-funding-bill-house-vote)
 - U.S. Const. amend. XX, § 2
-- The Hill, Mike Lillis, "Rosa DeLauro aims to extend government funding until mid-March," Dec. 1, 2026 — [article](https://thehill.com/homenews/house/6251544-house-democrats-push-march-funding/)
+- The Hill, Mike Lillis, "DeLauro wants to push government funding into mid-March," Dec. 1, 2026 — [article](https://thehill.com/homenews/house/6251544-house-democrats-push-march-funding/)
 - Companion entries: [December 11: The Purse, the War, and the Deadline](/articles/december-11-power-of-the-purse.html) · [The Capitol Audit Scorecard](/articles/capitol-audit-scorecard.html) · [Power of the Purse](/articles/capitol-audit-power-of-the-purse.html) · [War Powers](/articles/capitol-audit-war-powers.html)
