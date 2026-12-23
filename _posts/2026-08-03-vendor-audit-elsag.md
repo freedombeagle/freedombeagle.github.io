@@ -146,3 +146,31 @@ Third, and this is the finding that will outlast this specific product: **the pa
 - The comparison cards: [Flock Safety, 43](/articles/vendor-audit-flock-safety.html) · [Motorola Solutions, 46](/articles/vendor-audit-motorola-solutions.html) · [Genetec, 62](/articles/vendor-audit-genetec.html) · [Axon, 62](/articles/vendor-audit-axon.html) · [Rekor, 41](/articles/vendor-audit-rekor.html) · [Neology, 28](/articles/vendor-audit-neology.html)
 - The retention clocks this card refers to: [The Vendor Audit, Intermission](/articles/alpr-retention-clocks-explainer.html)
 - The grades are the journal's editorial judgment; every underlying factual claim above is quoted from an ELSAG- or Leonardo-published page as cited. Nothing in this card establishes that ELSAG, Leonardo, or SignalTrace has been misused, and it is not legal advice.
+
+---
+
+## Corrections and notes
+
+Since revised: In the opening section, this entry quotes the ELSAG SignalTrace page: “a groundbreaking software system for law enforcement, designed to identify groups of consumer electronic devices that routinely travel together, even when a license plate number is not known.” The quotation is kept as published. The page was revised between September 14 and September 25, 2026.
+
+Archived copies: [September 14, 2026](https://web.archive.org/web/20260914071302/https://www.leonardocompany-us.com/lpr/elsag-signaltrace) · [September 25, 2026](https://web.archive.org/web/20260925091305/https://www.leonardocompany-us.com/lpr/elsag-signaltrace)
+
+Since revised: In the opening section, this entry quotes the ELSAG SignalTrace page: “creates an electronic fingerprint for groups of the signals that the system determines are frequently emitted together.” The quotation is kept as published. The page was revised between September 14 and September 25, 2026.
+
+Archived copies: [September 14, 2026](https://web.archive.org/web/20260914071302/https://www.leonardocompany-us.com/lpr/elsag-signaltrace) · [September 25, 2026](https://web.archive.org/web/20260925091305/https://www.leonardocompany-us.com/lpr/elsag-signaltrace)
+
+Since revised: In the opening section, this entry quotes the ELSAG SignalTrace page: “an electronic fingerprint.” The quotation is kept as published. The page was revised between September 14 and September 25, 2026.
+
+Archived copies: [September 14, 2026](https://web.archive.org/web/20260914071302/https://www.leonardocompany-us.com/lpr/elsag-signaltrace) · [September 25, 2026](https://web.archive.org/web/20260925091305/https://www.leonardocompany-us.com/lpr/elsag-signaltrace)
+
+Since revised: In the opening section, this entry quotes the ELSAG SignalTrace page: “without the license plate number.” The quotation is kept as published. The page was revised between September 14 and September 25, 2026.
+
+Archived copies: [September 14, 2026](https://web.archive.org/web/20260914071302/https://www.leonardocompany-us.com/lpr/elsag-signaltrace) · [September 25, 2026](https://web.archive.org/web/20260925091305/https://www.leonardocompany-us.com/lpr/elsag-signaltrace)
+
+Since revised: In the opening section, this entry quotes the ELSAG SignalTrace page: “while 70 cars in 100 may contain iPhones, only one will have an iPhone 13rev2, an Audi radio, a pair of Bose headphones, a Garmin sports watch, a key finder, and the license plate ABC-1234.” The quotation is kept as published. The page was revised between September 14 and September 25, 2026.
+
+Archived copies: [September 14, 2026](https://web.archive.org/web/20260914071302/https://www.leonardocompany-us.com/lpr/elsag-signaltrace) · [September 25, 2026](https://web.archive.org/web/20260925091305/https://www.leonardocompany-us.com/lpr/elsag-signaltrace)
+
+Since revised: In area 3, “Candour about what the product does,” this entry quotes the ELSAG SignalTrace page: “a specific vehicle included in an electronic signature, without the license plate number.” The quotation is kept as published. The page was revised between September 14 and September 25, 2026.
+
+Archived copies: [September 14, 2026](https://web.archive.org/web/20260914071302/https://www.leonardocompany-us.com/lpr/elsag-signaltrace) · [September 25, 2026](https://web.archive.org/web/20260925091305/https://www.leonardocompany-us.com/lpr/elsag-signaltrace)

@@ -42,7 +42,10 @@ We will make mistakes. When a journal's entire value rests on being right, the h
 
 ### Corrections log
 
-*No corrections to date. When there are, they will appear here — dated, specific, and permanent.*
+- **December 15, 2026 — [The Vendor Audit: Axon](/articles/vendor-audit-axon.html).** In area 4, “Human review requirements,” the entry quoted Axon’s page as saying “an officer is the final decision maker, verifying the ALPR output before taking action.” The page reads “an officer is the final decision maker, verifying the ALPR output before taking any action.” The quotation has been corrected to the page’s wording.
+- **December 15, 2026 — [The Vendor Audit: Axon](/articles/vendor-audit-axon.html).** In area 6, “Data retention disclosure,” the entry quoted the Axon Cloud Services Privacy Notice as saying “for as long as needed to provide services, comply with legal obligations, resolve disputes, and enforce agreements.” The notice reads “for as long as needed to provide services, comply with our legal obligations, resolve disputes, and enforce our agreements.” The quotation has been corrected to the notice’s wording.
+- **December 15, 2026 — [The Vendor Audit: Rekor](/articles/vendor-audit-rekor.html).** In area 4, “Retention disclosure,” the entry quoted Rekor’s blog post as saying “define how long vehicle information and license plate images will be retained based on their own privacy and data retention policies.” The post reads “define how long the vehicle information and license plate image will be retained based on their own privacy, data retention and data management policies dependent on the severity and class of infraction.” The quotation has been corrected to the post’s wording.
+- **December 15, 2026 — [The Vendor Audit: Neology](/articles/vendor-audit-neology.html).** In area 2, “Data retention,” the entry quoted Neology’s Information Security Policy for Third Parties as saying “data should only be retained for as long as necessary to fulfil the contract or legal requirements.” The policy spells the word “fulfill.” The quotation has been corrected to the policy’s spelling.
 
 ## Independence and funding
 

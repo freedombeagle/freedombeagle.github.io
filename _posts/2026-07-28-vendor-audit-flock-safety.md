@@ -149,3 +149,27 @@ Second: nothing on this card is specific to Flock. Every one of the eight areas 
 - Denver vendor swap, California ALPR Privacy Act, state legislation, Fourth Circuit appeal: [The Cameras, Update](/articles/flock-cameras-followup-appeal-and-laws.html)
 - Why functional definitions survive vendor changes and brand-name rules do not: [Flock Is a Brand Name. The Cameras Are the Problem.](/articles/alpr-brand-name-language-explainer.html)
 - The grades are the journal's editorial judgment; every underlying factual claim above is quoted from a Flock-published page as cited.
+
+---
+
+## Corrections and notes
+
+Update, December 15, 2026: In area 1, “Impact statistics,” this entry quotes the Flock Safety homepage: “20% of U.S. crime is solved with Flock.” As of December 15, 2026, that quotation no longer appears on the vendor page. The Wayback Machine does not provide copies of Flock’s pages, and we could not date the change.
+
+Update, December 15, 2026: In area 1, “Impact statistics,” this entry quotes Flock’s federal facilities page: “15% US crime solved with Flock.” As of December 15, 2026, that quotation no longer appears on the vendor page. The Wayback Machine does not provide copies of Flock’s pages, and we could not date the change.
+
+Update, December 15, 2026: In area 1, “Impact statistics,” this entry quotes Flock’s federal facilities page: “2,800 Crimes solved daily,” As of December 15, 2026, that quotation no longer appears on the vendor page. The Wayback Machine does not provide copies of Flock’s pages, and we could not date the change.
+
+Update, December 15, 2026: In area 1, “Impact statistics,” this entry quotes Flock’s law enforcement page: “2,200+ Crimes solved per week,” As of December 15, 2026, that quotation no longer appears on the vendor page. The Wayback Machine does not provide copies of Flock’s pages, and we could not date the change.
+
+Update, December 15, 2026: In area 2, “Captures vehicles, not people,” this entry quotes Flock’s “What Is Flock” page: “deliberately avoiding the capture of unnecessary personal details about people.” As of December 15, 2026, that quotation no longer appears on the vendor page. The Wayback Machine does not provide copies of Flock’s pages, and we could not date the change.
+
+Update, December 15, 2026: In area 3, “No national database,” this entry writes that Flock’s LPR cameras page advertises “billions of monthly plate reads” in “a shared network.” As of December 15, 2026, that quotation no longer appears on the vendor page. The Wayback Machine does not provide copies of Flock’s pages, and we could not date the change.
+
+Update, December 15, 2026: In area 4, “Data retention disclosure,” this entry quotes Flock’s “What Is Flock” page: “unless the data is required for an ongoing investigation,” As of December 15, 2026, that quotation no longer appears on the vendor page. The Wayback Machine does not provide copies of Flock’s pages, and we could not date the change.
+
+Update, December 15, 2026: In area 4, “Data retention disclosure,” this entry quotes Flock’s LPR cameras page: “will offer an extended retention for up to one year,” As of December 15, 2026, that quotation no longer appears on the vendor page. The Wayback Machine does not provide copies of Flock’s pages, and we could not date the change.
+
+Update, December 15, 2026: In area 5, “Data ownership and third-party access,” this entry quotes Flock’s LPR cameras page: “belong[s] to and [is] retained solely by our customers,” As of December 15, 2026, that quotation no longer appears on the vendor page. The Wayback Machine does not provide copies of Flock’s pages, and we could not date the change.
+
+Update, December 15, 2026: In area 5, “Data ownership and third-party access,” this entry quotes Flock’s LPR cameras page: “a limited license to access the customer data for the sole purpose of providing our services,” As of December 15, 2026, that quotation no longer appears on the vendor page. The Wayback Machine does not provide copies of Flock’s pages, and we could not date the change.
