@@ -185,7 +185,7 @@ Still, a 36 is not a passing grade. On June 17, 2027, the hard cutoff both chamb
   - U.S. Customs and Border Protection, *FY2023–FY2025 Annual Statistics: Border Search of Electronic Devices at Ports of Entry* — [cbp.gov PDF](https://www.cbp.gov/sites/default/files/2026-09/fy23-fy25_annual_statistics_bsed_at_poes.pdf) · [CBP Directive No. 3340-049B (Jan. 2026)](https://www.cbp.gov/sites/default/files/2026-01/cbp_directive_3340-049b_jan_2026_508.pdf) · [CBP Electronic Device Search Overview](https://www.cbp.gov/travel/cbp-search-authority/border-search-electronic-devices)
 - **Judicial Decisions & Reference:**
   - *Carpenter v. United States*, 585 U.S. 296 (2018) — [supremecourt.gov](https://www.supremecourt.gov/opinions/17pdf/585us1r62_mlho.pdf)
-  - *Riley v. California*, 573 U.S. 373 (2014) — [supremecourt.gov](https://www.supremecourt.gov/opinions/13pdf/13-132_8l9c.pdf)
+  - *Riley v. California*, 573 U.S. 373 (2014) — [loc.gov](https://tile.loc.gov/storage-services/service/ll/usrep/usrep573/usrep573373/usrep573373.pdf)
   - *United States v. Flores-Montano*, 541 U.S. 149 (2004); *United States v. Verdugo-Urquidez*, 494 U.S. 259 (1990); *Mapp v. Ohio*, 367 U.S. 643 (1961); *Boyd v. United States*, 116 U.S. 616 (1886) — [Library of Congress U.S. Reports](https://www.loc.gov/collections/united-states-reports/)
   - *Alasaad v. Mayorkas*, 988 F.3d 8 (1st Cir. 2021); *United States v. Warshak*, 631 F.3d 266 (6th Cir. 2010) — [CourtListener](https://www.courtlistener.com/)
   - *Black's Law Dictionary* (12th ed. 2024) (definitions paraphrased and attributed)
