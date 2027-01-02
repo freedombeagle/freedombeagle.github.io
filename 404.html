@@ -18,3 +18,28 @@ permalink: /404.html
 </ul>
 
 <p>Or <a href="{{ '/search.html' | relative_url }}">search the archive</a>, browse the <a href="{{ '/series.html' | relative_url }}">completed series</a>, or head back to the <a href="{{ '/' | relative_url }}">front page</a>.</p>
+
+<script>
+(function () {
+  var path = window.location.pathname || '';
+  var renamed = {
+    '/sections/leash-law.html': '/sections/grievance-audit.html',
+    '/sections/leash-law': '/sections/grievance-audit.html',
+    '/sections/know-your-rights.html': '/sections/risk-of-rights.html',
+    '/sections/know-your-rights': '/sections/risk-of-rights.html',
+    '/articles/grievance-audit-14-finale-the-war-grievances.html': '/articles/grievance-audit-14-the-war-grievances.html',
+    '/articles/grievance-audit-14-finale-the-war-grievances': '/articles/grievance-audit-14-the-war-grievances.html'
+  };
+  var dest = null;
+  if (path === '/freedom-beagle' || path === '/freedom-beagle/') {
+    dest = '/';
+  } else if (path.indexOf('/freedom-beagle/') === 0) {
+    dest = path.slice('/freedom-beagle'.length) || '/';
+    if (dest === '/index.html') dest = '/';
+    if (renamed[dest]) dest = renamed[dest];
+  }
+  if (dest) {
+    window.location.replace(dest + window.location.search + window.location.hash);
+  }
+})();
+</script>
